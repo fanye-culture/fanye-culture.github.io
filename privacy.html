@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Fanye Culture (范野文化)</title>
+  <meta name="description" content="Privacy Policy and Pinterest API v5 Data Handling Notice for Fanye Culture (范野文化) internal visual reference sync tooling." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="./index.html">FANYE CULTURE <span>范野文化</span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="./index.html">Home</a>
+        <a href="./index.html#internal-tools">Internal Tools</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="https://github.com/fanye-culture" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Compliance &amp; Data Governance · Last Updated: December 2026</div>
+        <h1>Privacy &amp; API Data Policy</h1>
+        <p class="lead">
+          Privacy Policy for <strong>Fanye Aesthetic Sync</strong> (and Fanye Culture Design Anchor Sync), operated internally by <strong>Fanye Culture (范野文化)</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="policy-block">
+          <h2>1. Overview &amp; Data Controller · 适用范围与控制方</h2>
+          <p>
+            This Privacy Policy governs the handling of data by <strong>Fanye Culture (范野文化)</strong> ("the Studio", "we", "our") in connection with our first-party internal software tool <strong>Fanye Aesthetic Sync</strong>. The tool is designed strictly for single-organization, internal studio access to our own Pinterest Business account and is not offered as a public commercial SaaS or multi-tenant service.
+          </p>
+          <p>
+            本隐私政策适用于范野文化（Fanye Culture）内部自用工具 Fanye Aesthetic Sync。本工具仅用于授权读取本工作室自有认证 Pinterest 商业账号数据，不向公众提供多租户商业服务。
+          </p>
+        </article>
+
+        <article class="policy-block">
+          <h2>2. Pinterest API Data Accessed (First-Party Read-Only) · 读取的数据范围</h2>
+          <p>
+            Upon explicit OAuth 2.0 authorization granted by our studio account holder, the application uses read-only Pinterest API v5 scopes (<code>boards:read</code> and <code>pins:read</code>) solely to retrieve data belonging to our own authenticated account:
+          </p>
+          <ul>
+            <li>Board metadata belonging to our own account (board IDs, board names, descriptions, and section names).</li>
+            <li>Pin metadata and original media URLs saved to our own boards (Pin IDs, titles, descriptions, source links, and media asset URLs).</li>
+          </ul>
+          <p>
+            <strong>Strict Non-Collection Guarantee:</strong> We never access, scrape, collect, or store private data of external third-party Pinterest users, and our tool does not perform automated public posting, commenting, or spam actions.
+          </p>
+          <p>
+            在获得企业自有账号持有人的 OAuth 2.0 授权后，本工具仅使用只读权限（<code>boards:read</code>、<code>pins:read</code>）读取本账号下的画板名称与收藏 Pin 图元数据及原图地址；绝不读取或收集任何外部第三方用户的私人数据，亦不执行任何自动发布或干扰操作。
+          </p>
+        </article>
+
+        <article class="policy-block">
+          <h2>3. Purpose of Processing · 数据使用目的</h2>
+          <p>
+            Retrieved board and Pin records are used strictly for internal studio creative workflows, including local visual moodboard archiving, color palette extraction, composition indexing, and internal art-direction review. We never sell, rent, trade, or publicly redistribute Pinterest API data, nor do we use retrieved data for third-party advertising, tracking, or user profiling.
+          </p>
+          <p>
+            同步的画板与素材元数据仅用于工作室内部视觉档案整理、色板提取、构图索引与内部审片定调；绝不用于转售、广告画像或公开再分发。
+          </p>
+        </article>
+
+        <article class="policy-block">
+          <h2>4. Data Storage, Security &amp; Token Protection · 存储安全与令牌保护</h2>
+          <p>
+            Synchronized reference files and metadata are stored exclusively inside access-controlled local studio archive storage. OAuth 2.0 access tokens and refresh tokens are stored securely within the operating system's credential vault (Windows Credential Manager) and are never hardcoded into source repositories or exposed to third parties. All communication with Pinterest API endpoints occurs strictly over encrypted HTTPS (TLS).
+          </p>
+          <p>
+            同步的参考素材与元数据仅保存在受访问控制的工作室本地档案存储中；OAuth 访问与刷新令牌仅保存于操作系统级凭据管理器（Windows Credential Manager），永不硬编码于代码库或对外暴露，全部接口通信均采用 HTTPS 加密传输。
+          </p>
+        </article>
+
+        <article class="policy-block">
+          <h2>5. Retention, Revocation &amp; Deletion · 保存期限、授权撤销与删除</h2>
+          <p>
+            We retain synchronized references only for as long as needed for internal studio visual archiving. The account owner may revoke OAuth access at any time from Pinterest account settings (Security &amp; Logins / Connected Apps). Upon revocation or an internal deletion request, all stored OAuth tokens and associated synchronized caches are immediately purged.
+          </p>
+          <p>
+            账号持有人可随时在 Pinterest 账号设置中一键撤销应用授权；一旦撤销或请求删除，所有本地 OAuth 令牌及关联同步缓存将立即清理销毁。
+          </p>
+        </article>
+
+        <article class="policy-block">
+          <h2>6. Policy Updates &amp; Contact · 政策更新与联络方式</h2>
+          <p>
+            We may update this policy to reflect adjustments in our internal tooling or Pinterest Developer Platform requirements. For any privacy or compliance inquiries, please contact Fanye Culture via our official GitHub Organization page at <a href="https://github.com/fanye-culture" rel="noopener noreferrer">https://github.com/fanye-culture</a> or at <code>compliance@fanye-culture.studio</code>.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>&copy; 2026 Fanye Culture (范野文化). All rights reserved.</div>
+      <div><a href="./index.html">Back to Official Homepage</a></div>
+    </div>
+  </footer>
+</body>
+</html>
